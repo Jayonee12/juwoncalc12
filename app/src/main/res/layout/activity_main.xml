@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="@color/window_background"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="bottom"
+        android:padding="40dp"
+        android:background="@color/io_background"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="0"
+            android:textAlignment="textEnd"
+            android:textSize="40sp"
+            android:gravity="end"
+            android:textColor="@color/white"
+            tools:text="2+3+10" />
+
+        <TextView
+            android:id="@+id/output"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="50sp"
+            android:gravity="end"
+            android:textColor="@color/green"
+            tools:text="15" />
+
+    </LinearLayout>
+
+<ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="2"
+    android:fillViewport="true"
+    android:scrollbars="vertical">
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*">
+
+
+        <TableRow>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_clear"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:textSize="40sp"
+                android:textColor="@color/red"
+                android:text="C" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_bracket_left"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text="(" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_bracket_right"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text=")" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_div"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:textColor="@color/blue"
+                android:textStyle="bold"
+                android:textSize="40sp"
+                android:text="÷" />
+
+        </TableRow>
+
+        <TableRow>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_7"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text="7" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_8"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text="8" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_9"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text="9" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_mul"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                android:textColor="@color/blue"
+                style="@style/button_style"
+                android:textStyle="bold"
+                android:textSize="40sp"
+                android:text="×" />
+
+        </TableRow>
+
+        <TableRow>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_4"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text="4" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_5"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text="5" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_6"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text="6" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_sub"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:textColor="@color/blue"
+                android:textStyle="bold"
+                android:textSize="40sp"
+                android:text="-" />
+
+        </TableRow>
+
+        <TableRow>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_1"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text="1" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_2"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text="2" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_3"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text="3" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_add"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:textColor="@color/blue"
+                android:textStyle="bold"
+                android:textSize="40sp"
+                android:text="+" />
+
+        </TableRow>
+
+        <TableRow>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_0"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text="0" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_dot"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text="." />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_back"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                style="@style/button_style"
+                android:text="⌫" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_equals"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                android:textColor="@color/green"
+                style="@style/button_style"
+                android:textSize="40sp"
+                android:textStyle="bold"
+                android:text="="/>
+        </TableRow>
+        <TableRow>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_cos"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                android:textSize="25sp"
+                style="@style/button_style"
+                android:text="cos" />
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_tan"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                android:textSize="25sp"
+                style="@style/button_style"
+                android:text="tan" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_sin"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                android:textSize="25sp"
+                style="@style/button_style"
+                android:text="sin" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button_percent"
+                style="@style/button_style"
+                android:layout_width="wrap_content"
+                android:layout_height="105dp"
+                android:text="%"
+                android:textColor="@color/green"
+                android:textSize="34sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+    </TableLayout>
+    </ScrollView>
+
+
+
+
+
+
+</LinearLayout>
